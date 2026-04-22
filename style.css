@@ -1,0 +1,141 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+#inputcontainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin:2px
+}
+
+#inputcontainer button{
+    background-color: hsl(240, 100%, 60%);
+    border: 2px solid black;
+    margin-left: 10px;
+    height: 70px;
+    width: 250px;
+    border-radius: 20px;
+    font-size: 2rem;
+    color: aliceblue;
+}
+
+#inputcontainer button:hover{
+    background-color: hsl(240, 100%, 50%);
+    transition:ease 0.5s;
+    border: 4px solid black;
+}
+
+#hero{
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#sudokuGrid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 2px;
+    width: 450px;
+    border: 2px solid black;
+    padding: 5px;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.cell.active{
+    background-color: lightblue;
+}
+
+#submitDiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+
+#submitBtn{
+    width: 200px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: hsl(240, 100%, 60%);
+    color: aliceblue;
+    font-size: 2rem;
+}
+
+#mistakeCounter{
+    font-size: 2rem;
+    display: none;
+}
+
+#mistakesTime{
+    width: 100%;
+    text-align: center;
+}
+
+#timeElement{
+    margin-top: 10px;
+    font-size: 2rem;
+    display: none;
+}
+
+#finish{
+    display: none;
+    position: absolute;
+    z-index: 3;
+    width: 100%;
+    background-color: hsl(240, 100%, 60%, 0.9);
+    height: 100%;
+    top: 0;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#message{
+    position: relative;
+    bottom: 30%;
+    font-size: 3rem;
+    color: aliceblue;
+}
+
+#mistakes{
+    position: relative;
+    font-size: 2rem;
+    color:aliceblue;
+}
+
+#time{
+    position: relative;
+    font-size: 2rem;
+    margin-top: 10px;
+    color: aliceblue;
+}
+
+#refresh{
+    width: 200px;
+    height: 50px;
+    background-color: aliceblue;
+    border: 0;
+    box-shadow: 5px 5px 5px black;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+#refresh:hover{
+    width: 220px;
+    height: 55px;
+    transition: 1s;
+}

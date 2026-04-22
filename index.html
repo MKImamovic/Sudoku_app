@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+        <div id="inputcontainer">
+            <button id="choiceEasy" onclick="generate('easy')">Easy</button>
+            <button id="choiceMedium" onclick="generate('medium')">Medium</button>
+            <button id="choiceHard" onclick="generate('hard')">Hard</button>
+            
+        </div>
+        <div id="mistakesTime">
+            <span id="mistakeCounter"></span>
+            <span id="timeElement">00:00:00</span>
+        </div>
+        <div id="hero">
+            <div id="sudokuGrid">
+                
+                
+            </div>
+        </div>
+
+        <div id="submitDiv">
+            <button id="submitBtn" onclick="submit()">Submit</button>
+        </div>
+        
+        <div id="finish">
+            <span id="message">Congradulations, you have completed the sudoku!</span>
+            <br>
+            <span id="mistakes"></span>
+            <br>
+            <span id="time"></span>
+            <button onclick="location.reload()" id="refresh">Play Again</button>
+        </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
